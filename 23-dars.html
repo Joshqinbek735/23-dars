@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text">
+    <button onclick="bajar()">OK</button>
+
+    <script>
+        function bajar(){
+           let matn = document.getElementsByTagName('input')[0].value 
+           localStorage.setItem('suz', matn)
+
+           // localStorage.clear() xotirani tozalash
+
+           location.href = '23.2-dars-storage.html'
+           //location.reload() // sahifani yangilash
+
+           //history.forward() // oldingi sahifaga o'tish
+           //history.back() // orqadagi sahifaga o'tish
+
+        }
+    </script>
+</body>
+</html>
